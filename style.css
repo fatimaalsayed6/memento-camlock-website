@@ -343,3 +343,15 @@ button:focus-visible {
     }
 
 }
+
+/* Feature, team and policy additions */
+.features-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.team-social { margin-top: 16px; }
+.linkedin-link { display: inline-flex; align-items: center; gap: 7px; border: 1px solid #40516a; padding: 7px 13px; border-radius: 8px; font-size: 14px; }
+.linkedin-link:hover { border-color: #69e4c4; background: rgba(105,228,196,.08); }
+.faq-list { display: grid; gap: 14px; margin-top: 24px; }
+.faq-list summary { cursor: pointer; font-weight: 700; }
+.faq-list summary:focus-visible { outline: 2px solid #69e4c4; outline-offset: 5px; }
+.faq-list p { margin-bottom: 0; }
+.policy { max-width: 850px; }
+.policy h2 { font-size: 24px; margin-top: 32px; }
